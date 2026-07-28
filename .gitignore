@@ -1,0 +1,16 @@
+/node_modules
+/.next
+/out
+/build
+next-env.d.ts
+*.tsbuildinfo
+
+.env
+.env.local
+.env*.local
+
+.DS_Store
+npm-debug.log*
+
+# Intermediate PNG page renders for the benefits e-book OCR step.
+/data/_benefits_pages

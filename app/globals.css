@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "IBM Plex Sans";
+  --font-serif: "IBM Plex Serif";
+  --font-mono: "IBM Plex Mono";
+
+  /* Cool paper. Trustworthy, unfussy. */
+  --background: 210 33% 99%;
+  --foreground: 212 32% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 212 32% 14%;
+
+  /* Ink navy — the institution's voice. Buttons and marks. */
+  --primary: 208 66% 22%;
+  --primary-foreground: 210 33% 98%;
+
+  --secondary: 210 24% 95%;
+  --secondary-foreground: 208 40% 20%;
+  --muted: 210 24% 96%;
+  --muted-foreground: 210 13% 42%;
+  --accent: 210 26% 93%;
+  --accent-foreground: 208 40% 20%;
+  --destructive: 4 66% 44%;
+  --destructive-foreground: 210 33% 98%;
+
+  --border: 212 20% 89%;
+  --input: 212 20% 89%;
+  --ring: 208 66% 34%;
+
+  /* Sidebar surface, a shade off the main pane. */
+  --sidebar: 210 30% 97%;
+  --sidebar-foreground: 212 28% 20%;
+  --sidebar-border: 212 20% 90%;
+
+  /* Gold, used only as a hairline — seals, vaults, a single accent line. */
+  --gold: 36 44% 44%;
+
+  --radius: 0.625rem;
+}
+
+.dark {
+  /* A bank at night: navy-tinted charcoal, never pure black. */
+  --background: 209 42% 8%;
+  --foreground: 210 22% 90%;
+  --card: 209 40% 10%;
+  --card-foreground: 210 22% 90%;
+
+  --primary: 208 56% 44%;
+  --primary-foreground: 210 40% 97%;
+
+  --secondary: 208 30% 15%;
+  --secondary-foreground: 210 22% 90%;
+  --muted: 208 28% 14%;
+  --muted-foreground: 208 14% 60%;
+  --accent: 208 30% 18%;
+  --accent-foreground: 210 22% 92%;
+  --destructive: 4 60% 52%;
+  --destructive-foreground: 210 40% 97%;
+
+  --border: 208 26% 19%;
+  --input: 208 26% 21%;
+  --ring: 208 56% 56%;
+
+  --sidebar: 209 44% 9%;
+  --sidebar-foreground: 210 20% 82%;
+  --sidebar-border: 208 28% 16%;
+
+  --gold: 38 48% 60%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "ss01", "cv05";
+}
+
+/* Signature: an engraved concentric-ring seal. Faint coin/wax-seal watermark. */
+.seal-engraving {
+  background-image: repeating-radial-gradient(
+    circle at center,
+    hsl(var(--foreground) / 0.05) 0,
+    hsl(var(--foreground) / 0.05) 1px,
+    transparent 1px,
+    transparent 11px
+  );
+}
+
+/* A single gold hairline, for statement-like dividers. */
+.rule-gold {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    hsl(var(--gold) / 0.5) 20%,
+    hsl(var(--gold) / 0.5) 80%,
+    transparent
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
