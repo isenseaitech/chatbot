@@ -104,7 +104,7 @@ export function Sidebar({
         <Seal size={30} />
         <div className="leading-tight">
           <div className="font-serif text-base font-semibold text-foreground">
-            UBL
+            Helpdesk
           </div>
           <div className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
             Assistant

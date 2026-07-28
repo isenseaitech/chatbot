@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "UBL Helpdesk Chatbot",
+  title: "Helpdesk Chatbot",
   description:
     "An HR helpdesk assistant for UBL employees — policies, benefits, and leave.",
 };

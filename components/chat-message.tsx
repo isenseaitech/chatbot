@@ -30,7 +30,7 @@ export function ChatMessage({ message }: { message: Message }) {
       <Seal size={30} className="mt-0.5" />
       <div className="min-w-0 flex-1 pt-0.5">
         <div className="mb-1 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
-          UBL Helpdesk
+          Helpdesk
         </div>
         <div className="text-sm leading-relaxed text-foreground">
           {message.content ? (

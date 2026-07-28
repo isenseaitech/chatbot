@@ -23,7 +23,7 @@ export function Greeting() {
   return (
     <div className="text-center animate-rise">
       <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-        UBL Helpdesk
+        Helpdesk
       </p>
       <h2 className="text-balance font-serif text-3xl font-medium leading-tight text-foreground sm:text-4xl">
         {LINES[index]}

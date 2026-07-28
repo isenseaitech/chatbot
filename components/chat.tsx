@@ -206,7 +206,7 @@ export function Chat() {
             <PanelLeft />
           </Button>
           <span className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground md:hidden">
-            UBL Helpdesk
+            Helpdesk
           </span>
         </header>
 
